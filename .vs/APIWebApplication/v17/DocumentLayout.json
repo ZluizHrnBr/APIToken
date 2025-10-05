@@ -1,0 +1,87 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\Luiz Guilherme\\source\\repos\\APIWebApplication\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{1C4706CE-4E64-464C-A47A-E2011D4DABF3}|APIWebApplication\\APIWebApplication.csproj|c:\\users\\luiz guilherme\\source\\repos\\apiwebapplication\\apiwebapplication\\services\\tokenservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{1C4706CE-4E64-464C-A47A-E2011D4DABF3}|APIWebApplication\\APIWebApplication.csproj|solutionrelative:apiwebapplication\\services\\tokenservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{1C4706CE-4E64-464C-A47A-E2011D4DABF3}|APIWebApplication\\APIWebApplication.csproj|c:\\users\\luiz guilherme\\source\\repos\\apiwebapplication\\apiwebapplication\\controllers\\weatherforecastcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{1C4706CE-4E64-464C-A47A-E2011D4DABF3}|APIWebApplication\\APIWebApplication.csproj|solutionrelative:apiwebapplication\\controllers\\weatherforecastcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{1C4706CE-4E64-464C-A47A-E2011D4DABF3}|APIWebApplication\\APIWebApplication.csproj|c:\\users\\luiz guilherme\\source\\repos\\apiwebapplication\\apiwebapplication\\dto\\userdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{1C4706CE-4E64-464C-A47A-E2011D4DABF3}|APIWebApplication\\APIWebApplication.csproj|solutionrelative:apiwebapplication\\dto\\userdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 1,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedHeight": 308,
+          "SelectedChildIndex": 2,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "UserDTO.cs",
+              "DocumentMoniker": "C:\\Users\\Luiz Guilherme\\source\\repos\\APIWebApplication\\APIWebApplication\\Dto\\UserDTO.cs",
+              "RelativeDocumentMoniker": "APIWebApplication\\Dto\\UserDTO.cs",
+              "ToolTip": "C:\\Users\\Luiz Guilherme\\source\\repos\\APIWebApplication\\APIWebApplication\\Dto\\UserDTO.cs",
+              "RelativeToolTip": "APIWebApplication\\Dto\\UserDTO.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAQAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-03T20:33:46.953Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "WeatherForecastController.cs",
+              "DocumentMoniker": "C:\\Users\\Luiz Guilherme\\source\\repos\\APIWebApplication\\APIWebApplication\\Controllers\\WeatherForecastController.cs",
+              "RelativeDocumentMoniker": "APIWebApplication\\Controllers\\WeatherForecastController.cs",
+              "ToolTip": "C:\\Users\\Luiz Guilherme\\source\\repos\\APIWebApplication\\APIWebApplication\\Controllers\\WeatherForecastController.cs",
+              "RelativeToolTip": "APIWebApplication\\Controllers\\WeatherForecastController.cs",
+              "ViewState": "AgIAABoAAAAAAAAAAAAQwCsAAAAsAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-03T20:26:03.185Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "TokenService.cs",
+              "DocumentMoniker": "C:\\Users\\Luiz Guilherme\\source\\repos\\APIWebApplication\\APIWebApplication\\Services\\TokenService.cs",
+              "RelativeDocumentMoniker": "APIWebApplication\\Services\\TokenService.cs",
+              "ToolTip": "C:\\Users\\Luiz Guilherme\\source\\repos\\APIWebApplication\\APIWebApplication\\Services\\TokenService.cs",
+              "RelativeToolTip": "APIWebApplication\\Services\\TokenService.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAB4AAAA7AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-03T20:22:16.62Z",
+              "EditorCaption": ""
+            }
+          ]
+        },
+        {
+          "DockedHeight": 19,
+          "SelectedChildIndex": -1,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{d78612c7-9962-4b83-95d9-268046dad23a}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:1:0:{d212f56b-c48a-434c-a121-1c5d80b59b9f}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{34e76e81-ee4a-11d0-ae2e-00a0c90fffc3}"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
