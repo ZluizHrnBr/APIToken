@@ -45,3 +45,4 @@ C:\Users\Luiz Guilherme\source\repos\APIWebApplication\APIWebApplication\bin\Deb
 C:\Users\Luiz Guilherme\source\repos\APIWebApplication\APIWebApplication\bin\Debug\net5.0\Npgsql.dll
 C:\Users\Luiz Guilherme\source\repos\APIWebApplication\APIWebApplication\bin\Debug\net5.0\Npgsql.EntityFrameworkCore.PostgreSQL.dll
 C:\Users\Luiz Guilherme\source\repos\APIWebApplication\APIWebApplication\bin\Debug\net5.0\System.IdentityModel.Tokens.Jwt.dll
+C:\Users\Luiz Guilherme\source\repos\APIWebApplication\APIWebApplication\obj\Debug\net5.0\APIWebApplication.sourcelink.json

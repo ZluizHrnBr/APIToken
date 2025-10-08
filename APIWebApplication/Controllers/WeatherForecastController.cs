@@ -1,11 +1,15 @@
 ﻿using System;
 using System.Collections.Generic;
 using System.Linq;
+
 using System.Security.Claims;
 using System.Threading.Tasks;
+using APIWebApplication.Models;
 using APIWebApplication.Services;
 using Microsoft.AspNetCore.Mvc;
 using Microsoft.Extensions.Logging;
+
+
 
 namespace APIWebApplication.Controllers
 {
@@ -18,11 +22,11 @@ namespace APIWebApplication.Controllers
             "Freezing", "Bracing", "Chilly", "Cool", "Mild", "Warm", "Balmy", "Hot", "Sweltering", "Scorching"
         };
 
-        private readonly ILogger<WeatherForecastController> _logger;
-
-        public WeatherForecastController(ILogger<WeatherForecastController> logger)
+        private readonly  TokenService _tokenService;
+        
+        public WeatherForecastController()
         {
-            _logger = logger;
+           _tokenService = new TokenService();
         }
 
         [HttpGet]
@@ -39,10 +43,19 @@ namespace APIWebApplication.Controllers
         }
 
         [HttpGet("/Token")]
-        public ActionResult GerarToken([FromServices] TokenService token, ClaimsPrincipal claims)
+        public ActionResult GerarToken()
         {
-            var gerarToken = token.Create();
-            return Ok(gerarToken);
+            string user = _tokenService.Create(new User(
+                1,
+                "balta.io@gmail.com",
+                "André Baltieri",
+                "xyzz",
+                new List<string>()
+                {
+                    "student",
+                    "premium"
+                }));
+            return Ok(user);
         }
     }
 }

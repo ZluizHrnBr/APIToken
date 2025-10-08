@@ -1,4 +1,5 @@
 ﻿using APIWebApplication.Dto;
+using APIWebApplication.Models;
 using Microsoft.Extensions.Configuration;
 using Microsoft.IdentityModel.Tokens;
 using System;
@@ -10,7 +11,8 @@ namespace APIWebApplication.Services
 {
     public class TokenService
     {
-        public string Create()
+    
+        public string Create(User user)
         {
             var handler = new JwtSecurityTokenHandler();
 
@@ -22,13 +24,14 @@ namespace APIWebApplication.Services
             var tokenDescriptor = new SecurityTokenDescriptor()
             {
                 SigningCredentials = credentials,
-                Expires = DateTime.UtcNow.AddHours(5)
+                Expires = DateTime.UtcNow.AddHours(5),
+                Subject = GenerateClaims(user)
             };
 
             var token = handler.CreateToken(tokenDescriptor);
             return handler.WriteToken(token);
         }
-        private ClaimsIdentity GenerateClaims(UserDTO user)
+        private ClaimsIdentity GenerateClaims(User user)
         {
             var ci  = new ClaimsIdentity();
 
@@ -38,9 +41,9 @@ namespace APIWebApplication.Services
             ci.AddClaim(new Claim(ClaimTypes.Email, user.Email));
 
 
-            foreach (var VARIABLES in user.Roles)
+            foreach (var role in user.Roles)
             {
-
+                ci.AddClaim(new Claim(ClaimTypes.Role, role));
             }
 
             return ci;
